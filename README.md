@@ -49,36 +49,6 @@ M-Pesa Daraja API · Authentication · SMS APIs · WebSockets · Push Notificati
 
 ---
 
-## Featured Projects
-
-### 1. CharChat — Real-Time Messaging Platform
-
-An independent messaging application project focused on building a modern communication experience for users in Kenya and the wider African market.
-
-The project explores real-time messaging, authentication, user presence, media communication, and push notifications.
-
-**Technologies:** React Native · Expo · Node.js · Express · TypeScript · Supabase · WebSockets
-
----
-
-### 2. Zimora Cloud POS — Business Management Platform
-
-A cloud-based point-of-sale and business management solution designed for businesses in Kenya.
-
-The platform focuses on simplifying retail operations through inventory management, sales processing, receipts, reporting, staff management, and subscription functionality.
-
-**Technologies:** Next.js · React · TypeScript · Tailwind CSS · Supabase · PostgreSQL
-
----
-
-### 3. Omnishop — E-Commerce Platform
-
-An e-commerce platform exploring digital retail operations, including product management, inventory, order processing, real-time updates, and payment integration.
-
-**Technologies:** React · Node.js · Express.js · Prisma · PostgreSQL · Socket.IO · M-Pesa
-
----
-
 ## Current Focus
 
 - Building and improving CharChat's messaging infrastructure.
